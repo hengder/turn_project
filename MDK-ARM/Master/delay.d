@@ -1,0 +1,9 @@
+master\delay.o: ..\System\delay.c
+master\delay.o: D:\Keil5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include\stm32f10x.h
+master\delay.o: .\RTE\_Master\RTE_Components.h
+master\delay.o: ../Drivers/CMSIS/Include/core_cm3.h
+master\delay.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+master\delay.o: ../Drivers/CMSIS/Include/cmsis_version.h
+master\delay.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+master\delay.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+master\delay.o: D:\Keil5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include\system_stm32f10x.h
